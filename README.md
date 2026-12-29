@@ -4,6 +4,8 @@ Open-data benchmark & public Top-100 dataset from **[SiteMirror Tools](https://u
 
 > **Interactive Explorer & Full Charts:** [https://usesitemirror.com/reports/shopify-top-100-stack-2026.html](https://usesitemirror.com/reports/shopify-top-100-stack-2026.html)  
 > **50 Deep Brand Tech Stack Audits:** [https://usesitemirror.com/audits/index.html](https://usesitemirror.com/audits/index.html)  
+> **Interactive Open Agentic Explorer & 32-App SaaS Cost Auditor (Free, Live):** [ShopAtlas](https://shopatlas.usesitemirror.com/) & [StackGuard](https://stackguard.usesitemirror.com/)  
+> **Agency Cost Comparison (vs. Store Leads / BuiltWith / Commerce Inspector):** [https://usesitemirror.com/compare/shoplens-vs-store-leads.html](https://usesitemirror.com/compare/shoplens-vs-store-leads.html)  
 > **Full 998-Store Commercial Workbook (.xlsx + CSV + JSON + 661 B2B Emails + 586 Agency Leads):** [https://usesitemirror.com/dataset.html](https://usesitemirror.com/dataset.html) (`$39` one-time · use code `LAUNCH20` for `$31.20`)
 
 ---
